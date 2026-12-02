@@ -145,7 +145,7 @@ If you'd like to support my open-source work directly, you can buy me a coffee v
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request to add new open-source AI platforms, update star counts, or refine SaaS pricing details.
+Contributions are welcome! Please feel free to submit a Pull Request to add new open-source AI platforms, update Stars_Counts, or refine SaaS pricing details.
 
 ## 📄 License
 
