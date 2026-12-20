@@ -104,6 +104,7 @@ Whether you are building production machine learning pipelines, self-hosting ope
 * [Arize Phoenix](https://phoenix.arize.com) [![GitHub Repo stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social&color=white)](https://github.com/Arize-ai/phoenix/stargazers) - Open-source AI observability and evaluation platform for tracing LLM applications, benchmarking RAG retrieval, and monitoring drift.
 * [OpenLLMetry](https://www.traceloop.com/openllmetry) [![GitHub Repo stars](https://img.shields.io/github/stars/traceloop/openllmetry?style=social&color=white)](https://github.com/traceloop/openllmetry/stargazers) - OpenTelemetry-based observability library for instrumenting LLM applications, vector databases, and agent frameworks.
 * [KitOps](https://kitops.ml) [![GitHub Repo stars](https://img.shields.io/github/stars/kitops-ml/kitops?style=social&color=white)](https://github.com/kitops-ml/kitops/stargazers) - Open-source packaging and registry standard (ModelKits) for versioning models, datasets, and code as OCI-compliant artifacts.
+* [ai-panel](https://github.com/ai-dashboad/ai-panel) [![GitHub Repo stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers) - MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 
 ---
 
